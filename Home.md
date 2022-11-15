@@ -17,3 +17,15 @@ https://drive.google.com/file/d/19b36p0BPzgZeCPS3lqv-wCA6igMNnVZO/view?usp=shari
 # Documento arquitectura, conclusiones y consideraciones migración en la nube
 
 https://drive.google.com/file/d/1RMln_qA5AZz9bAH6CMRLXrnAC0jFGSdu/view?usp=sharing
+
+# Video pruebas de estres balanceador de carga
+
+https://drive.google.com/file/d/1JDgpzOpFNnfn-Kqt7XO4nxoj28cI1l_1/view?usp=sharing
+
+# Documento escenarios prueba balanceador de carga
+
+https://drive.google.com/file/d/1ZXSF1IqOqTQlSBtqoV5OVeF4GbwQOdOa/view?usp=sharing
+
+# Documento arquitectura, conclusiones y consideraciones balanceador de carga
+
+https://drive.google.com/file/d/1qYpxuN7D9v7OruUc74ELgWk-RPBnF67h/view?usp=sharing
