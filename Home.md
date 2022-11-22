@@ -29,3 +29,15 @@ https://drive.google.com/file/d/1ZXSF1IqOqTQlSBtqoV5OVeF4GbwQOdOa/view?usp=shari
 # Documento arquitectura, conclusiones y consideraciones balanceador de carga
 
 https://drive.google.com/file/d/1qYpxuN7D9v7OruUc74ELgWk-RPBnF67h/view?usp=sharing
+
+# Video pruebas de estres escalabilidad capa asincrona
+
+https://drive.google.com/file/d/171eku0zz2T78m3Nd3ycfA_DpSmp8cAD_/view?usp=sharing
+
+# Documento escenarios prueba escalabilidad capa asincrona
+
+https://drive.google.com/file/d/1uvZZ25ASztOgXq400pX9Tcx_PoUiunV-/view?usp=sharing
+
+# Documento arquitectura, conclusiones y consideraciones escalabilidad capa asincrona
+
+
