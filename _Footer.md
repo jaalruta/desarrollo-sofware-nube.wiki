@@ -5,3 +5,7 @@
 # Video sustentación balanceador de carga
 
 [Video balanceador de carga en gcp](https://drive.google.com/file/d/1jdjAYH5NapVphCLk84ajquFkFKvGfOiO/view?usp=sharing)
+
+# Video sustentación escalabilidad
+
+[Video escalabilidad](https://uniandes-my.sharepoint.com/:v:/g/personal/ja_ruedat1_uniandes_edu_co/EfCBICy6vZlPtOYVvnVmzyAB38lekUN6Htbup0Mn5Sbung?e=6Uqo11)
