@@ -9,3 +9,7 @@
 # Video sustentación escalabilidad
 
 [Video escalabilidad](https://uniandes-my.sharepoint.com/:v:/g/personal/ja_ruedat1_uniandes_edu_co/EfCBICy6vZlPtOYVvnVmzyAB38lekUN6Htbup0Mn5Sbung?e=6Uqo11)
+
+# Video modelo de despliegue en PaaS
+
+[Video despliegue en PaaS](https://uniandes-my.sharepoint.com/:v:/g/personal/ja_ruedat1_uniandes_edu_co/EaNF3bMVAfRAgClCw88GW6IBgLyi0-zF_c_C_MUGGa0ZtA?e=KWZkOi)
